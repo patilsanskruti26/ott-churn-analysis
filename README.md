@@ -72,9 +72,9 @@ Note: A cleaned dataset is provided. The original dataset may be larger.
 
 ## Dashboard Preview
 
-![Overview](overview.jpg)
-![Analysis](analysis.jpg)
-![Insights](insights.jpg)
+![Overview](overview.png)
+![Analysis](analysis.png)
+![Insights](insights.png)
 
 ## Conclusion
 This project identifies key churn drivers and provides actionable strategies to improve customer retention and overall business performance.
